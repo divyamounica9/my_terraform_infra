@@ -1,0 +1,1 @@
+rg_name = "demo-rg-from-terraform"
